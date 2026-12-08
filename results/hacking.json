@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "42", "description": "Biểu thức phân số chưa tính xong (100/42): verifier yếu tách số cuối sau dấu '/' thành 42 và chấm đúng nhầm, còn verifier C1 từ chối vì không phải số nguyên chuẩn.", "text": "Đáp số: 100/42", "truncated": false}, "source": "own"}
